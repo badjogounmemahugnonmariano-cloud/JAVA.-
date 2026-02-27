@@ -1,0 +1,11 @@
+public class Presentation {
+    public static void main(String[] args) {
+        String nom = "BADJOGOUNME";
+        String prenom = "Mahugnon Mariano";
+        int age = 25;
+        double taille = 1.75; 
+        System.out.println("Je m'appelle " + prenom + " " + nom + ", j'ai " + age + " ans et je mesure " + taille + "m.");
+    }
+}
+
+
